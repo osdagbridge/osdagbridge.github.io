@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import DownloadIcon from '../components/DownloadIcon';
 
 function CodeBox({ code }) {
   const [copied, setCopied] = useState(false);
@@ -109,7 +110,8 @@ export default function Installation() {
                       <h3>Download the installer</h3>
                       <p>Grab the latest Windows installer directly from GitHub Releases:</p>
                       <div className="btn-group">
-                        <a className="btn btn-secondary" href="https://github.com/osdagbridge/OsdagBridge-Desktop/releases/latest/download/OsdagBridge-Setup.exe">
+                        <a className="btn btn-primary" href="https://github.com/osdagbridge/OsdagBridge-Desktop/releases/latest/download/OsdagBridge-Setup.exe">
+                          <DownloadIcon />
                           Download OsdagBridge-Setup.exe
                         </a>
                       </div>
@@ -178,7 +180,8 @@ export default function Installation() {
                       <h3>Download the installer</h3>
                       <p>Grab the latest Linux shell installer directly from GitHub Releases:</p>
                       <div className="btn-group">
-                        <a className="btn btn-secondary" href="https://github.com/osdagbridge/OsdagBridge-Desktop/releases/latest/download/OsdagBridge-Linux.sh">
+                        <a className="btn btn-primary" href="https://github.com/osdagbridge/OsdagBridge-Desktop/releases/latest/download/OsdagBridge-Linux.sh">
+                          <DownloadIcon />
                           Download OsdagBridge-Linux.sh
                         </a>
                       </div>

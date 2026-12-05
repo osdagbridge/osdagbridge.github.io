@@ -2,6 +2,7 @@ import React from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import DownloadIcon from '../components/DownloadIcon';
 
 export default function Home() {
   return (
@@ -24,10 +25,12 @@ export default function Home() {
               <img src="https://img.shields.io/github/license/osdagbridge/OsdagBridge-Desktop" alt="License" />
             </div>
             <div className="btn-group">
-              <a className="btn btn-secondary" href="https://github.com/osdagbridge/OsdagBridge-Desktop/releases/latest/download/OsdagBridge-Setup.exe">
+              <a className="btn btn-primary" href="https://github.com/osdagbridge/OsdagBridge-Desktop/releases/latest/download/OsdagBridge-Setup.exe">
+                <DownloadIcon />
                 Download for Windows
               </a>
-              <a className="btn btn-secondary" href="https://github.com/osdagbridge/OsdagBridge-Desktop/releases/latest/download/OsdagBridge-Linux.sh">
+              <a className="btn btn-primary" href="https://github.com/osdagbridge/OsdagBridge-Desktop/releases/latest/download/OsdagBridge-Linux.sh">
+                <DownloadIcon />
                 Download for Linux
               </a>
               <Link className="btn btn-outline" to="/docs/1-introduction">
