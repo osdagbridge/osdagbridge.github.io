@@ -92,7 +92,7 @@ const config = {
             position: 'left',
           },
           {
-            href: 'https://github.com/osdag-admin/OsdagBridge',
+            href: 'https://github.com/osdagbridge/OsdagBridge-Desktop',
             label: 'GitHub',
             position: 'right',
           },
